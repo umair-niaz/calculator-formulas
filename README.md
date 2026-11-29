@@ -2,7 +2,7 @@
 
 Plain-language formulas for common everyday calculators, each with a worked example you can check by hand. No dependencies, no sign-up, just the math.
 
-Contents: [Percentage](#percentage) · [Loan payment (EMI)](#loan-payment-emi) · [Compound interest](#compound-interest) · [BMI](#bmi) · [GCF and LCM](#gcf-and-lcm) · [Temperature](#temperature) · [Average](#average) · [Tip](#tip)
+Contents: [Percentage](#percentage) · [Loan payment (EMI)](#loan-payment-emi) · [Compound interest](#compound-interest) · [BMI](#bmi) · [GCF and LCM](#gcf-and-lcm) · [Temperature](#temperature) · [Average](#average) · [Tip](#tip) · [Simple interest](#simple-interest) · [Profit margin and markup](#profit-margin-and-markup) · [Ohm's law](#ohms-law) · [Pace and speed](#pace-and-speed)
 
 ---
 
@@ -127,6 +127,58 @@ each_pays = (bill + tip) / people
 ```
 
 Example: bill 84, tip 18%, 3 people → tip = 15.12, each pays (84 + 15.12) / 3 = **33.04**
+
+---
+
+## Simple interest
+
+```
+I = P * r * t
+total = P + I
+```
+
+- `P` = starting amount
+- `r` = annual rate as a decimal (5% = 0.05)
+- `t` = years
+
+Example: P = 1,000, r = 5%, t = 3 years → I = 1000 * 0.05 * 3 = **150**, total = **1,150**
+
+---
+
+## Profit margin and markup
+
+```
+margin = (price - cost) / price * 100
+markup = (price - cost) / cost * 100
+```
+
+Margin is a share of the selling price; markup is a share of the cost, so markup is always the larger number.
+
+Example: cost 60, price 80 → profit 20, margin = 20 / 80 = **25%**, markup = 20 / 60 ≈ **33.33%**
+
+---
+
+## Ohm's law
+
+```
+V = I * R
+P = V * I
+```
+
+- `V` = voltage (volts), `I` = current (amps), `R` = resistance (ohms), `P` = power (watts)
+
+Example: 12 V across 4 Ω → I = 12 / 4 = **3 A**, P = 12 * 3 = **36 W**
+
+---
+
+## Pace and speed
+
+```
+pace  = time / distance
+speed = distance / time
+```
+
+Example: 10 km in 50 minutes → pace = 50 / 10 = **5:00 min/km**, speed = 10 / (50 / 60) = **12 km/h**
 
 ---
 
