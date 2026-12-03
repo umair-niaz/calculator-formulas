@@ -188,3 +188,6 @@ Example: 10 km in 50 minutes → pace = 50 / 10 = **5:00 min/km**, speed = 10 / 
 - Corrections welcome: open an issue if you spot a mistake.
 
 License: MIT
+
+
+**Where these are used:** these formulas power the free calculators at [CalculatorEver](https://www.calculatorever.com), where each page shows the formula and steps beside the answer.
